@@ -1,105 +1,266 @@
-import { ArrowRight } from 'lucide-react';
-import { TESTIMONIALS } from '../data/portfolioData';
+
+import { ArrowRight, Building2, CalendarDays, MapPin, Phone } from 'lucide-react';
 import { PageId } from '../types';
 
 interface TestimonialsPageProps {
   onNavigate: (page: PageId) => void;
 }
 
+const COLLABORATIONS = [
+  {
+    id: 'kumweta',
+    name: 'Kumweta',
+    representative: 'Harry Mwananyau',
+    position: 'Chief Executive Officer',
+    phone: '+260 97 697 9735',
+    year: '2024',
+    number: '01',
+  },
+  {
+    id: 'rich-fabrics',
+    name: 'Rich Fabrics',
+    representative: 'Memory Shabiyemba',
+    position: 'Chief Executive Officer',
+    phone: '+260 97 029 9120',
+    year: '2025',
+    number: '02',
+  },
+  {
+    id: 'nangoma',
+    name: 'Nangoma Safari Lodge',
+    representative: 'Kapita Banda',
+    position: 'Managing Director',
+    phone: '+260 97 771 4018',
+    year: '2026',
+    number: '03',
+  },
+  {
+    id: 'women-of-skill',
+    name: 'Women of Skill Hub',
+    representative: 'Mrs Nyirongo',
+    position: 'Chief Executive Officer',
+    phone: '+260 97 988 4290',
+    year: 'Year to be confirmed',
+    number: '04',
+  },
+];
+
 export function TestimonialsPage({ onNavigate }: TestimonialsPageProps) {
-  const [leadTestimonial, ...otherTestimonials] = TESTIMONIALS;
-
   return (
-    <div className="mx-auto max-w-[1200px] px-6 py-12 lg:px-8 lg:py-16">
-      <div className="border-b border-white/10 pb-8">
-        <p className="text-xs font-semibold text-[#FB923C]">Client Perspectives</p>
-        <h1 className="mt-2 font-serif text-4xl font-bold tracking-tight text-white sm:text-5xl">
-          Trusted by Couples, Founders & <span className="text-[#F97316]">Collectors.</span>
+    <div className="mx-auto max-w-[1200px] px-6 py-16 lg:px-8 lg:py-24">
+
+      {/* Page Introduction */}
+      <section className="border-b border-white/10 pb-12">
+
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+          Professional Relationships
+        </p>
+
+        <h1 className="mt-5 max-w-3xl font-serif text-4xl font-semibold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
+          Built on Trust.
+          <span className="text-[#F97316]"> Defined by Creativity.</span>
         </h1>
-        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#9CA3AF]">
-          Eight years of building lasting trust across Makeni Villa, Lusaka, and destination
-          commissions throughout Zambia.
-        </p>
-      </div>
 
-      <div className="grid grid-cols-1 gap-6 border-b border-white/10 py-7 sm:grid-cols-3">
-        <div>
-          <p className="font-serif text-3xl font-bold tabular-nums text-white">98%</p>
-          <p className="mt-1 text-xs text-[#9CA3AF]">
-            New commissions originating via client referrals
-          </p>
-        </div>
-        <div>
-          <p className="font-serif text-3xl font-bold tabular-nums text-white">100%</p>
-          <p className="mt-1 text-xs text-[#9CA3AF]">
-            On-schedule gallery and print delivery record
-          </p>
-        </div>
-        <div>
-          <p className="font-serif text-3xl font-bold tabular-nums text-[#F97316]">8 Years</p>
-          <p className="mt-1 text-xs text-[#9CA3AF]">
-            Dedicated practice in weddings, portraits & events
-          </p>
-        </div>
-      </div>
+        <p className="mt-6 max-w-2xl text-sm leading-8 text-[#9CA3AF]">
+          Over eight years in photography, I have had the opportunity to
+          connect and collaborate with organisations and business
+          professionals. Every professional relationship represents an
+          opportunity to create meaningful visual stories and lasting impressions.
+        </p>
 
-      <blockquote className="mt-10 rounded-2xl border border-white/10 bg-[#161C28] p-8 md:p-12">
-        <p className="text-xs font-semibold text-[#FB923C]">
-          Featured Review · {leadTestimonial.occasion} · {leadTestimonial.year}
-        </p>
-        <p className="mt-4 font-serif text-2xl leading-relaxed text-white md:text-3xl">
-          “{leadTestimonial.quote}”
-        </p>
-        <footer className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5">
+        <div className="mt-9 flex flex-wrap items-center gap-6 text-xs text-[#9CA3AF]">
+          <span className="inline-flex items-center gap-2">
+            <MapPin className="h-4 w-4 text-[#F97316]" />
+            Lusaka, Zambia
+          </span>
+
+          <span className="inline-flex items-center gap-2">
+            <CalendarDays className="h-4 w-4 text-[#F97316]" />
+            8 Years of Experience
+          </span>
+        </div>
+
+      </section>
+
+      {/* Experience Overview */}
+      <section className="grid grid-cols-1 gap-8 border-b border-white/10 py-10 sm:grid-cols-3">
+
+        <div>
+          <p className="font-serif text-4xl font-semibold text-white">
+            08<span className="text-[#F97316]">+</span>
+          </p>
+          <p className="mt-2 text-xs uppercase tracking-wider text-[#9CA3AF]">
+            Years of Experience
+          </p>
+        </div>
+
+        <div>
+          <p className="font-serif text-4xl font-semibold text-white">
+            04
+          </p>
+          <p className="mt-2 text-xs uppercase tracking-wider text-[#9CA3AF]">
+            Listed Organisations
+          </p>
+        </div>
+
+        <div>
+          <p className="font-serif text-4xl font-semibold text-white">
+            <span className="text-[#F97316]">01</span>
+          </p>
+          <p className="mt-2 text-xs uppercase tracking-wider text-[#9CA3AF]">
+            Creative Vision
+          </p>
+        </div>
+
+      </section>
+
+      {/* Collaborations */}
+      <section className="mt-16">
+
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+
           <div>
-            <p className="text-sm font-semibold text-white">{leadTestimonial.clientName}</p>
-            <p className="text-xs text-[#9CA3AF]">{leadTestimonial.location}</p>
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              Selected Relationships
+            </p>
+
+            <h2 className="mt-3 font-serif text-3xl font-semibold text-white sm:text-4xl">
+              Organisations & Collaborations
+            </h2>
           </div>
-          <p className="text-xs text-[#D1D5DB]">{leadTestimonial.outcome}</p>
-        </footer>
-      </blockquote>
 
-      <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
-        {otherTestimonials.map((item) => (
-          <blockquote
-            key={item.id}
-            className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#131822] p-6"
-          >
-            <div>
-              <p className="text-xs text-[#FB923C]">
-                {item.location} · {item.year}
-              </p>
-              <p className="mt-3 font-serif text-xl leading-relaxed text-[#F3F4F6]">
-                “{item.quote}”
-              </p>
-            </div>
-            <footer className="mt-6 border-t border-white/10 pt-4">
-              <p className="text-sm font-semibold text-white">{item.clientName}</p>
-              <p className="mt-0.5 text-xs text-[#9CA3AF]">{item.occasion}</p>
-              <p className="mt-2 text-xs text-[#D1D5DB]">{item.outcome}</p>
-            </footer>
-          </blockquote>
-        ))}
-      </div>
-
-      <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-white/10 bg-[#131822] p-8 sm:flex-row sm:items-center">
-        <div>
-          <h2 className="font-serif text-2xl font-bold text-white">
-            Planning a wedding, portrait session, or cultural event?
-          </h2>
-          <p className="mt-1 text-sm text-[#9CA3AF]">
-            Share your preferred date and Misheck will respond within 24 hours.
+          <p className="max-w-xs text-sm leading-6 text-[#9CA3AF]">
+            Professional connections built through creativity,
+            dedication and shared vision.
           </p>
+
         </div>
-        <button
-          type="button"
-          onClick={() => onNavigate('contact')}
-          className="inline-flex items-center gap-2 rounded-lg bg-[#F97316] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#EA580C] transition-colors whitespace-nowrap shrink-0"
-        >
-          <span>Check Availability</span>
-          <ArrowRight className="h-4 w-4" aria-hidden="true" />
-        </button>
-      </div>
+
+        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2">
+
+          {COLLABORATIONS.map((item) => (
+            <article
+              key={item.id}
+              className="group relative overflow-hidden rounded-2xl border border-white/10 bg-[#131822] p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#F97316]/50 hover:bg-[#161C28] sm:p-8"
+            >
+
+              <div className="flex items-start justify-between">
+
+                <span className="font-mono text-xs tracking-widest text-[#F97316]">
+                  {item.number} / COLLABORATION
+                </span>
+
+                <span className="rounded-full border border-white/10 px-3 py-1 text-xs text-[#D1D5DB]">
+                  {item.year}
+                </span>
+
+              </div>
+
+              <div className="mt-9">
+
+                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03]">
+                  <Building2 className="h-5 w-5 text-[#F97316]" />
+                </div>
+
+                <h3 className="font-serif text-2xl font-semibold text-white transition-colors group-hover:text-[#F97316] sm:text-3xl">
+                  {item.name}
+                </h3>
+
+              </div>
+
+              <div className="mt-8 border-t border-white/10 pt-6">
+
+                <p className="text-xs font-medium uppercase tracking-wider text-[#9CA3AF]">
+                  Key Contact
+                </p>
+
+                <p className="mt-2 text-base font-semibold text-white">
+                  {item.representative}
+                </p>
+
+                <p className="mt-1 text-sm text-[#9CA3AF]">
+                  {item.position}
+                </p>
+
+                <a
+                  href={`tel:${item.phone.replace(/\s/g, '')}`}
+                  className="mt-5 inline-flex items-center gap-2 text-sm text-[#D1D5DB] transition-colors hover:text-[#F97316]"
+                >
+                  <Phone className="h-4 w-4 text-[#F97316]" />
+                  {item.phone}
+                </a>
+
+              </div>
+
+              <div className="pointer-events-none absolute -bottom-16 -right-10 h-40 w-40 rounded-full bg-[#F97316]/[0.04] blur-3xl transition-all duration-500 group-hover:bg-[#F97316]/[0.10]" />
+
+            </article>
+          ))}
+
+        </div>
+
+      </section>
+
+      {/* Professional Statement */}
+      <section className="mt-24 border-t border-white/10 pt-16">
+
+        <div className="mx-auto max-w-3xl text-center">
+
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+            The Creative Approach
+          </p>
+
+          <h2 className="mt-5 font-serif text-3xl font-semibold leading-tight text-white sm:text-4xl">
+            Seeing Beyond the Frame.
+            <span className="text-[#F97316]"> Capturing What Matters.</span>
+          </h2>
+
+          <p className="mt-5 text-sm leading-8 text-[#9CA3AF]">
+            With a passion for natural light, authentic expressions and
+            thoughtful composition, I approach every assignment with a
+            commitment to quality. My aim is to create visual work that
+            communicates, connects and stands the test of time.
+          </p>
+
+        </div>
+
+      </section>
+
+      {/* Contact CTA */}
+      <section className="mt-20 rounded-2xl border border-white/10 bg-[#131822] p-8 sm:p-12">
+
+        <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+
+          <div className="max-w-xl">
+
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#F97316]">
+              Let's Connect
+            </p>
+
+            <h2 className="mt-4 font-serif text-3xl font-semibold text-white sm:text-4xl">
+              Have a Project in Mind?
+            </h2>
+
+            <p className="mt-4 text-sm leading-7 text-[#9CA3AF]">
+              Whether you're an individual, organisation or business,
+              let's create something meaningful together.
+            </p>
+
+          </div>
+
+          <button
+            type="button"
+            onClick={() => onNavigate('contact')}
+            className="group inline-flex shrink-0 items-center gap-3 rounded-lg bg-[#F97316] px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#EA580C]"
+          >
+            Get in Touch
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </button>
+
+        </div>
+
+      </section>
+
     </div>
   );
 }

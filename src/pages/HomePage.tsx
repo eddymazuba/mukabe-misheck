@@ -21,30 +21,36 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
   return (
     <div className="bg-[#0B0E14] text-[#F9FAFB]">
       {/* Section 1: Dark Studio Split-Screen Hero matching reference */}
-      <section className="mx-auto max-w-[1200px] px-6 pt-10 pb-12 lg:px-8 lg:pt-14 lg:pb-16">
-        <div className="grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12 lg:gap-12">
+      <section className="mx-auto max-w-[1200px] px-4 pt-6 pb-10 sm:px-6 sm:pt-10 sm:pb-12 lg:px-8 lg:pt-14 lg:pb-16">
+        <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12 lg:gap-12">
           {/* Left Column: Bold Two-Tone Serif Display & CTAs */}
           <div className="flex flex-col justify-center lg:col-span-6 py-2">
             <p className="text-xs font-semibold tracking-wide text-[#FB923C]">
-              Available for Booking · Makeni Villa, Lusaka
+              Mukabe Photography · Makeni Villa, Lusaka
             </p>
 
-            <h1 className="mt-4 font-serif text-[clamp(2.65rem,4.8vw,4.1rem)] font-bold leading-[1.06] tracking-tight text-white">
-              Capturing Moments, Creating{' '}
-              <span className="text-[#F97316]">Memories.</span>
-            </h1>
+           <h1 className="mt-5 font-serif text-[clamp(2.5rem,7vw,5rem)] font-bold leading-[1.04] tracking-tight text-white">
+    Every frame tells a story.
+    <span className="mt-2 block text-[#F97316]">
+      Every moment matters.
+    </span>
+  </h1>
 
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-[#9CA3AF]">
-              Professional photography by <strong className="font-semibold text-white">{PHOTOGRAPHER_PROFILE.name}</strong>.
-              Combining eight years of technical precision with artistic vision to capture timeless
-              weddings, expressive portraits, cultural events, and fine art in Makeni Villa and beyond.
-            </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-4">
+            <p className="mt-6 max-w-xl text-[15px] leading-8 text-[#9CA3AF] sm:text-base">
+    Led by <strong className="font-semibold text-white">
+      {PHOTOGRAPHER_PROFILE.name}
+    </strong>, Mukabe Photography brings together eight years of
+    experience, creative vision and a passion for visual storytelling.
+    From expressive portraits and weddings to cultural celebrations
+    and professional events, we turn meaningful moments into timeless
+    visual experiences.
+  </p>
+            <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center">
               <button
                 type="button"
                 onClick={() => onNavigate('contact')}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#F97316] px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#EA580C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B0E14] whitespace-nowrap shrink-0"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#F97316] px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#EA580C] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F97316] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B0E14] sm:w-auto"
               >
                 <span>Book Your Session</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -53,7 +59,7 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
               <button
                 type="button"
                 onClick={() => onNavigate('portfolio')}
-                className="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-[#131822] px-6 py-3 text-sm font-semibold text-white transition-colors duration-200 hover:border-[#F97316]/60 hover:bg-[#19202E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F97316] whitespace-nowrap shrink-0"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-[#131822] px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:border-[#F97316]/60 hover:bg-[#19202E] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F97316] sm:w-auto"
               >
                 <span>View My Work</span>
               </button>
@@ -62,21 +68,21 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
 
           {/* Right Column: Framed Photographer Portrait Card */}
           <div className="lg:col-span-6">
-            <div className="relative h-full min-h-[380px] lg:min-h-[490px] overflow-hidden rounded-2xl border border-white/10 bg-[#131822]">
+            <div className="relative h-full min-h-[300px] overflow-hidden rounded-2xl border border-white/10 bg-[#131822] sm:min-h-[380px] lg:min-h-[490px]">
               <ResilientImage
                 src={PHOTOGRAPHER_PROFILE.portraitUrl}
                 alt="Misheck Justin Mukabe holding a rangefinder camera in his Makeni Villa studio"
                 title={PHOTOGRAPHER_PROFILE.name}
-                className="h-full w-full min-h-[380px] lg:min-h-[490px]"
+                className="h-full w-full min-h-[300px] sm:min-h-[380px] lg:min-h-[490px]"
                 imgClassName="object-cover object-top"
               />
 
               {/* Measured Dark Bottom Scrim */}
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B0E14]/95 via-[#0B0E14]/55 to-transparent p-6">
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B0E14]/95 via-[#0B0E14]/55 to-transparent p-4 sm:p-6">
                 <p className="text-[11px] font-semibold tracking-wider text-[#FB923C]">
                   LEAD PHOTOGRAPHER
                 </p>
-                <p className="mt-1 font-serif text-2xl font-bold text-white">
+                <p className="mt-1 font-serif text-xl font-bold text-white sm:text-2xl">
                   {PHOTOGRAPHER_PROFILE.name}
                 </p>
                 <p className="mt-0.5 text-xs text-[#D1D5DB]">
@@ -113,21 +119,21 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
         </div>
 
         {/* Full-Width 4-Column Credential Strip below Hero Split */}
-        <div className="mt-12 grid grid-cols-2 gap-6 border-y border-white/10 py-7 sm:grid-cols-4">
+        <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-6 border-y border-white/10 py-5 sm:mt-12 sm:gap-6 sm:py-7 sm:grid-cols-4">
           <div>
-            <p className="font-serif text-3xl font-bold tabular-nums text-white">8+</p>
+            <p className="font-serif text-2xl font-bold tabular-nums text-white sm:text-3xl">8+</p>
             <p className="mt-1 text-xs text-[#9CA3AF]">Years of field experience</p>
           </div>
           <div>
-            <p className="font-serif text-3xl font-bold tabular-nums text-white">100%</p>
+            <p className="font-serif text-2xl font-bold tabular-nums text-white sm:text-3xl">100%</p>
             <p className="mt-1 text-xs text-[#9CA3AF]">On-schedule gallery delivery</p>
           </div>
           <div>
-            <p className="font-serif text-3xl font-bold tabular-nums text-white">4K+</p>
+            <p className="font-serif text-2xl font-bold tabular-nums text-white sm:text-3xl">4K+</p>
             <p className="mt-1 text-xs text-[#9CA3AF]">Frames captured across Zambia</p>
           </div>
           <div>
-            <p className="font-serif text-3xl font-bold text-[#F97316]">Makeni Villa</p>
+            <p className="font-serif text-2xl font-bold text-[#F97316] sm:text-3xl">Makeni Villa</p>
             <p className="mt-1 text-xs text-[#9CA3AF]">Natural-light Lusaka studio</p>
           </div>
         </div>
@@ -140,26 +146,26 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
       >
         <div className="animate-marquee flex w-max gap-8 whitespace-nowrap">
           <span>
-            selected works · documentary weddings · natural light portraiture · cultural galas ·
+            your smile is our focus · documentary weddings · natural light portraiture · cultural galas ·
             archival fine art · makeni villa, lusaka
           </span>
           <span>
-            selected works · documentary weddings · natural light portraiture · cultural galas ·
+            your smile is our focus · documentary weddings · natural light portraiture · cultural galas ·
             archival fine art · makeni villa, lusaka
           </span>
           <span>
-            selected works · documentary weddings · natural light portraiture · cultural galas ·
+            your smile is our focus · documentary weddings · natural light portraiture · cultural galas ·
             archival fine art · makeni villa, lusaka
           </span>
         </div>
       </div>
 
       {/* Section 2: Selected Works Bento Grid */}
-      <section className="mx-auto max-w-[1200px] px-6 py-16 lg:px-8 lg:py-20">
-        <div className="flex flex-wrap items-end justify-between gap-6">
+      <section className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+        <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end sm:gap-6">
           <div>
             <p className="text-xs font-semibold text-[#FB923C]">Curated Gallery</p>
-            <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-white sm:text-4xl">
               Selected Commissions & Studies
             </h2>
           </div>
@@ -173,7 +179,7 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
           </button>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-12">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:mt-10 sm:gap-6 md:grid-cols-12">
           {featuredWorks.map((item, idx) => {
             const colSpan = idx === 0 || idx === 3 ? 'md:col-span-7' : 'md:col-span-5';
             return (
@@ -188,16 +194,16 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
                   alt={`${item.title} — ${item.category} photography in ${item.location}`}
                   title={item.title}
                   loading="lazy"
-                  className="h-[320px] sm:h-[360px] w-full"
+                  className="h-[240px] w-full sm:h-[360px]"
                   imgClassName="group-hover:scale-[1.03]"
                 />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-6 text-white">
-                  <div className="flex items-end justify-between gap-4">
-                    <div>
-                      <p className="text-xs text-[#FB923C]">
-                        {item.category} · {item.location} · {item.year}
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/45 to-transparent p-4 text-white sm:p-6">
+                  <div className="flex items-end justify-between gap-3">
+                    <div className="min-w-0">
+                      <p className="text-[11px] text-[#FB923C] sm:text-xs">
+                        {item.category} · {item.year}
                       </p>
-                      <h3 className="mt-1 font-serif text-2xl font-semibold">{item.title}</h3>
+                      <h3 className="mt-1 font-serif text-lg font-semibold leading-snug sm:text-2xl">{item.title}</h3>
                     </div>
                     <span className="font-mono text-[11px] tabular-nums text-[#D1D5DB] hidden sm:inline">
                       {item.exif.lens} · {item.exif.aperture}
@@ -212,11 +218,11 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
 
       {/* Section 3: Studio Ethos & Adjacent Client Proof */}
       <section className="border-y border-white/10 bg-[#11151E]">
-        <div className="mx-auto max-w-[1200px] px-6 py-16 lg:px-8 lg:py-20">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
+        <div className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
               <p className="text-xs font-semibold text-[#FB923C]">Craft & Trust</p>
-              <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-white">
+              <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-white sm:text-3xl">
                 Eight Years Behind the Lens in Makeni Villa
               </h2>
               <p className="mt-4 text-[15px] leading-relaxed text-[#9CA3AF]">
@@ -224,18 +230,18 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
                 celebration or a quiet morning portrait, Misheck works calmly in the background so
                 honest emotion leads every frame.
               </p>
-              <div className="mt-6 flex flex-wrap gap-4">
+              <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <button
                   type="button"
                   onClick={() => onNavigate('services')}
-                  className="rounded-lg bg-[#F97316] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#EA580C] transition-colors"
+                  className="rounded-lg bg-[#F97316] px-4 py-3 text-xs font-semibold text-white hover:bg-[#EA580C] transition-colors sm:py-2.5"
                 >
                   View Pricing & Packages
                 </button>
                 <button
                   type="button"
                   onClick={() => onNavigate('testimonials')}
-                  className="rounded-lg border border-white/15 px-4 py-2.5 text-xs font-semibold text-white hover:border-[#F97316] transition-colors"
+                  className="rounded-lg border border-white/15 px-4 py-3 text-xs font-semibold text-white hover:border-[#F97316] transition-colors sm:py-2.5"
                 >
                   Read All Reviews
                 </button>
@@ -248,7 +254,7 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
                   key={item.id}
                   className="flex flex-col justify-between rounded-2xl border border-white/10 bg-[#161C28] p-6"
                 >
-                  <p className="font-serif text-lg leading-relaxed text-[#F3F4F6]">
+                  <p className="font-serif text-base leading-relaxed text-[#F3F4F6] sm:text-lg">
                     “{item.quote}”
                   </p>
                   <footer className="mt-6 border-t border-white/10 pt-4">
@@ -265,11 +271,11 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
       </section>
 
       {/* Section 4: Field Notes / Photography Blog Preview */}
-      <section className="mx-auto max-w-[1200px] px-6 py-16 lg:px-8 lg:py-20">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+      <section className="mx-auto max-w-[1200px] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+        <div className="flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-end sm:gap-4">
           <div>
             <p className="text-xs font-semibold text-[#FB923C]">Studio Journal</p>
-            <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-white">
+            <h2 className="mt-2 font-serif text-2xl font-bold tracking-tight text-white sm:text-3xl">
               Photography Notes & Recent Projects
             </h2>
           </div>
@@ -304,14 +310,14 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
         </div>
 
         {/* Direct Studio CTA Banner */}
-        <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-white/10 bg-[#131822] p-8 sm:flex-row sm:items-center">
-          <div className="flex items-start gap-4">
+        <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-2xl border border-white/10 bg-[#131822] p-5 sm:mt-14 sm:flex-row sm:items-center sm:p-8">
+          <div className="flex items-start gap-3 sm:gap-4">
             <Sparkles className="mt-1 h-5 w-5 shrink-0 text-[#F97316]" aria-hidden="true" />
             <div>
-              <h3 className="font-serif text-2xl font-bold text-white">
+              <h3 className="font-serif text-xl font-bold text-white sm:text-2xl">
                 Ready to plan your next shoot in Makeni Villa?
               </h3>
-              <p className="mt-1 text-sm text-[#9CA3AF]">
+              <p className="mt-1 text-sm leading-relaxed text-[#9CA3AF]">
                 Reserve your wedding date, portrait session, or corporate event coverage.
               </p>
             </div>
@@ -319,7 +325,7 @@ export function HomePage({ onNavigate, onOpenLightbox, onSelectJournal }: HomePa
           <button
             type="button"
             onClick={() => onNavigate('contact')}
-            className="inline-flex items-center gap-2 rounded-lg bg-[#F97316] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#EA580C] transition-colors whitespace-nowrap shrink-0"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#F97316] px-5 py-3 text-sm font-semibold text-white hover:bg-[#EA580C] transition-colors sm:w-auto"
           >
             <span>Book Your Session</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />

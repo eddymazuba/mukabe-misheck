@@ -10,21 +10,23 @@ import {
 export const PHOTOGRAPHER_PROFILE = {
   name: 'Misheck Justin Mukabe',
   shortName: 'Misheck J. Mukabe',
-  tagline: 'Capturing Moments, Creating Memories',
+  tagline: 'Your smile is our focus',
   yearsExperience: 8,
   foundedYear: 2018,
   location: 'Makeni Villa, Lusaka, Zambia',
   studioAddress: 'Plot 48, Palm Drive, Makeni Villa, Lusaka',
-  phone: '+260 97 742 8910',
-  email: 'studio@misheckmukabe.com',
+  phone: '+260 777 109 185',
+  email: 'misheckjustines4@gmail.com',
+  facebookName: 'Mukabe Photography ZM',
+  facebookUrl: 'https://www.facebook.com/871925519836893',
   hours: 'Tuesday – Saturday · 08:30 – 17:30 CAT',
   coordinates: {
     lat: -15.4682,
     lng: 28.2415,
     label: '15.4682° S, 28.2415° E',
   },
-  portraitUrl: '/src/assets/images/about_misheck_portrait_1796027835095.jpg',
-  heroUrl: '/src/assets/images/hero_signature_frame_1796027833489.jpg',
+  portraitUrl: '/src/assets/images/mj3.jpg',
+  heroUrl: '/src/assets/images/mj3.jpg',
 };
 
 export const GALLERY_ITEMS: GalleryItem[] = [
@@ -34,7 +36,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     category: 'Weddings',
     year: '2026',
     location: 'Makeni & Kafue Plains, Lusaka',
-    imageUrl: '/src/assets/images/hero_signature_frame_1796027833489.jpg',
+    imageUrl: '/src/assets/images/mj3.jpg',
     aspect: '4:3',
     client: 'Chanda & Mutale',
     story:
